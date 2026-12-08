@@ -81,12 +81,14 @@ Answer these five, in writing, with the value read and the date read:
 4. **Which licence?** On the distribution. None stated means the source portal's terms apply: read them.
 5. **Who is the owner?** Publisher and contact point. Problems with the data go to them, not to the portal.
 
-Measured on 8 December 2026, as an example of why this matters: the 1,678 datasets under the EU institutions'
-parent catalogue had no entry modified in 2026, and some were marked discontinued, while Eurostat's own
-catalogue had 1,371 entries changed in five weeks. For current EU law and publications the live source is
+Measured on 8 December 2026, as an example of why this matters: the EU level of the portal was 124
+catalogues holding 56,224 datasets, of which 9,385 carried a `modified` date in 2026 and 15,163 carried none.
+A record's date is not the data's date: the Transparency Register record, last modified in August 2026,
+links a file regenerated every night. So open the distributions and look for a "latest" link or a live
+service before judging a dataset stale. For current EU law and publications the live source is
 the Publications Office's own SPARQL endpoint (`https://publications.europa.eu/webapi/rdf/sparql`), which
-`edp.py sparql --endpoint` can query. The catalogue tells you where the live source is; it is rarely the live
-source itself.
+`edp.py sparql --endpoint` can query. The portal's own SPARQL holds the descriptions of datasets, not their
+contents: the catalogue tells you where the live source is; it is rarely the live source itself.
 
 ## Query
 

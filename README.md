@@ -90,9 +90,11 @@ Every command that changes the portal prints what it would do and stops, unless 
 
 ## Three things we measured that the documentation does not say
 
-1. **The catalogue is not the data.** On 8 December 2026 none of the 1,678 datasets listed under the EU
-   institutions' parent catalogue had been modified in 2026, and some were marked discontinued. Eurostat's own
-   catalogue had 1,371 entries changed in five weeks. Check a dataset's dates before you depend on it.
+1. **The catalogue is not the data, and a record's date is not the data's date.** On 8 December 2026 the
+   EU level of the portal was 124 catalogues holding 56,224 datasets. 9,385 carried a `modified` date in 2026
+   and 15,163 carried none. Yet the Transparency Register record, last modified in August, links a file that
+   is regenerated every night. Open a dataset's links before you judge whether it is current, and look for a
+   "latest" link among its distributions.
 2. **Date filters skip records without a date.** Many records carry no `modified` value. Use the catalogue
    record's date instead; the query is in the search reference.
 3. **Portal-wide SPARQL aggregates time out.** Scope queries to a catalogue or a country, and use search
