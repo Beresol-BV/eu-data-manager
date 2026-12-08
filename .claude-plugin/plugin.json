@@ -1,0 +1,10 @@
+{
+  "name": "eu-data-portal",
+  "version": "0.1.0",
+  "description": "Work with the European Data Portal (data.europa.eu): find and vet datasets, query its search API and SPARQL endpoint, write and validate DCAT-AP metadata, publish through the registry API, prepare harvesting requests, and handle high-value datasets.",
+  "author": { "name": "Beresol BV", "url": "https://beresol.eu" },
+  "homepage": "https://github.com/Beresol-BV/eu-data-manager",
+  "repository": "https://github.com/Beresol-BV/eu-data-manager",
+  "license": "MIT",
+  "keywords": ["open-data", "data-europa-eu", "dcat-ap", "sparql", "high-value-datasets", "metadata", "european-union"]
+}

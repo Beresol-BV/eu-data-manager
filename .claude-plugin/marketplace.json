@@ -1,0 +1,12 @@
+{
+  "name": "beresol",
+  "description": "Claude plugins by Beresol: open-source tools for working with the EU.",
+  "owner": { "name": "Beresol BV", "url": "https://beresol.eu" },
+  "plugins": [
+    {
+      "name": "eu-data-portal",
+      "source": "./",
+      "description": "European Data Portal: find, vet, query and publish EU open data."
+    }
+  ]
+}
